@@ -13,11 +13,12 @@
 12. Dodanie pogrubienia dla nagłówków oraz zawijania tekstu dla etykiet składników i sposobu przygotowania.
 13. Wyskakiwaly błędy po zakończeniu działania programu. Dodano metody display_no_meal_selected_message do wyświetlania komunikatu ostrzegawczego, gdy użytkownik nie wybierze typu dania.
 14. Dodanie etykiety self.results_label do wyświetlania liczby znalezionych przepisów.
-Nie udało się zrobić:
+
+**To czego nie udało się zrobić:**
 1. Przyciski "Kuchnia Świata". Brak reakcji na przyciski "Kuchnia Świata". Problem nie został naprawiony.
 2. Problemy z ładowaniem obrazów z lokalnego komputera oraz nieprawidłowe wyświetlanie.
 3. Problemy z rozdzielczością obrazów, które się rozjeżdżają i nie wyświetlają poprawnie.
 4. W końcu zdecydowano się na rezygnację z obrazów z powodu problemów z wyświetlaniem.
 
-Podsumowanie testów:
+**Podsumowanie testów:**
 W projekcie udało się poprawnie skonfigurować połączenie z bazą danych, dodać funkcje wyszukiwania i obsługi interfejsu użytkownika, a także implementować mechanizmy obsługi błędów. Natomiast problemy z przyciskami "Kuchnia Świata" oraz wyświetlaniem obrazów nie zostały rozwiązane, co doprowadziło do rezygnacji z implementacji tych funkcji.
