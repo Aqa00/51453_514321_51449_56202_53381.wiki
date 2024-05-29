@@ -1,3 +1,15 @@
+Zmiany 06.05.2024
+* modyfikacja kodu, połączenie bazy z programem.
+* nie udane połączenie, konfiguracja programu pycharm,
+* Instalacja MariaDB, import bazy danych mySQL. Połączenie bazy z kodem.
+* pobrano dodatkowe zależności,
+Instalacja:
+libgirepository1.0-dev
+libcairo2-dev
+PyGObject
+* pomyślne połączenie programu z bazą.
+
+
 **Zmiany 29.05.2024:**
 * Zrezygnowano z obrazów. Problem z wyświetlaniem.
 * Dodano pogrubienie dla nagłówków (nazwa przepisu, czas przygotowania, składniki, sposób przygotowania) za pomocą set_markup.
