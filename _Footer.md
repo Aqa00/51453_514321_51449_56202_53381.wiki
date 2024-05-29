@@ -1,4 +1,4 @@
-Zmiany 06.05.2024
+**Zmiany 06.05.2024**
 * modyfikacja kodu, połączenie bazy z programem.
 * nie udane połączenie, konfiguracja programu pycharm,
 * Instalacja MariaDB, import bazy danych mySQL. Połączenie bazy z kodem.
@@ -8,7 +8,8 @@ libgirepository1.0-dev
 libcairo2-dev
 PyGObject
 * pomyślne połączenie programu z bazą.
-Zmiany 11.05.2024
+
+**Zmiany 11.05.2024**
 *utworzenie pliku konfiguracyjnego json dla połączenia z bazą
 *Dane uwierzytelniania w innym miejscu aby nie udostępniać danych uwierzytelniania publicznie.
 *Zaciągnięcie pliku konfiguracyjnego do kodu.
@@ -23,8 +24,8 @@ Dodałem przycisk Powrót w create_recipe_screen oraz metodę on_back_button_cli
 
 Zwiększenie wartości wrap_width do 500 w rendererze Gtk.CellRendererText, aby zapewnić szersze wyświetlanie tekstu.
 Ustawienie minimalnej szerokości kolumny za pomocą column.set_min_width(500).
-5.Zmiany, które zostały wprowadzone:
 
+5.Zmiany, które zostały wprowadzone:
 Ustawienie domyślnego rozmiaru okna na 800x600 za pomocą self.set_default_size(800, 600).
 Ustawienie minimalnej szerokości kolumny na 500 pikseli w Gtk.TreeViewColumn poprzez column.set_min_width(500).
 Ustawienie minimalnej szerokości okna przewijania na 600 pikseli za pomocą
@@ -54,9 +55,20 @@ INSERT INTO rodzaje_posilkow (ID, Rodzaj_posilku) VALUES
 (8, 'Kolacja wegetariańska'),
 (9, 'Kolacja wegańska');
 
+**Zmiany 19.05.2024**
 Podczas wyszukiwania błędy.
 Pole obraz na razie zostawiam, bo będę próbował jeszcze dodać obrazy.
 Tagi jako przyciski z najpopularniejszymi słowami lub zaciągnąć tagi na stronę główną jako podpowiedzi.
+Poprawa wyświetlanego rozmiaru okna.
+Usunięto pełny ekran:
+Początkowo aplikacja miała uruchamiać się w trybie pełnoekranowym, ale usunęliśmy tę funkcjonalność. Chcieliśmy aby wyświetlała się w pełnym ekranie ale z przyskami funkcyjnymi. Tymczasem zrobiliśmy całkowicie pełny ekran.
+Ostatecznie w konstruktorze init metody MealTypeWindow ustawiłem domyślny rozmiar okna na 1897 x 927 pikseli za pomocą `self. Aplikacja teraz uruchamia się w pełnym ekranie ale z zachowaniem przycisków funkcyjnych. Gdy aplikację odłączymy od pełnego okna to przechodzi ona w rodzielczość 1897 x 927 pikseli. Taki efekt nam odpowiada.
+Wyświetlanie tagów jako przyciski:
+Zamiast wyświetlania tagów w tabeli z przepisami, teraz są one wyświetlane na ekranie powitalnym jako przyciski. Kliknięcie przycisku z tagiem automatycznie wypełnia pole wyszukiwania odpowiednim tagiem i uruchamia wyszukiwanie przepisów.
+Rozmieszczenie tagów w układzie pionowym i poziomym:
+Do rozmieszczenia przycisków z tagami użyliśmy Gtk.FlowBox, który pozwala na elastyczne rozmieszczenie przycisków zarówno w pionie, jak i w poziomie. Dzięki temu przyciski są bardziej czytelne i łatwe do użycia.
+Modyfikacja zapytania MySQL aby wyszukiwarka szukała po każdym słowie zawartym w przepisach. Zapytanie utworzyłem tak aby search_text przeszukał czy słowo znajduje się w dowolnym z wymienionych pól: Nazwa, Czas_przygotowania, Skladniki, Sposob_przygotowania oraz Tagi.
+
 **Zmiany 29.05.2024:**
 * Zrezygnowano z obrazów. Problem z wyświetlaniem.
 * Dodano pogrubienie dla nagłówków (nazwa przepisu, czas przygotowania, składniki, sposób przygotowania) za pomocą set_markup.
