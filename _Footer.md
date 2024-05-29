@@ -8,3 +8,6 @@
 * Dodano metodę display_no_meal_selected_message, która wyświetla komunikat ostrzegawczy, gdy użytkownik nie wybierze typu dania.
 * W metodzie search_recipes dodano sprawdzenie, czy selected_meal jest None. Jeśli tak, to wywoływana jest metoda display_no_meal_selected_message i przerywane jest wyszukiwanie.
 * Aktualizacja tworzenia obiektów Gtk.MessageDialog za pomocą nazwanych argumentów, aby uniknąć ostrzeżeń o przestarzałych metodach. Program wyświetlał błędy po zamknięciu.
+* Dodałem etykietę self.results_label w metodzie create_welcome_screen.
+* Zaktualizowałem create_recipe_screen, aby wyświetlała liczbę znalezionych przepisów.
+* Zaktualizowałem metodę display_no_results_message, aby aktualizowała self.results_label na "Znaleziono 0 przepisów".
