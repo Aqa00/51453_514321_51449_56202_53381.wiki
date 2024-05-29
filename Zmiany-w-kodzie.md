@@ -31,7 +31,8 @@ Ustawienie minimalnej szerokości kolumny na 500 pikseli w Gtk.TreeViewColumn po
 Ustawienie minimalnej szerokości okna przewijania na 600 pikseli za pomocą
 self.scrolled_window.set_min_content_width(600).
 Umożliwienie zmiany rozmiaru kolumny za pomocą column.set_resizable(True).
-Zmiany 18.05.2024
+
+**Zmiany 18.05.2024**
 Dodatkowe kolumny: Dodamy kolumny Czas przygotowania, Składniki i Tagi.
 Dodatkowe informacje obok przepisów.
 W tej zmodyfikowanej wersji create_recipe_screen() pole Id_posilku nie jest dodawane do Gtk.ListStore, a podczas dodawania przepisów do Gtk.ListStore, pomija się pierwszy element każdej tupli, którym jest Id_posilku.
