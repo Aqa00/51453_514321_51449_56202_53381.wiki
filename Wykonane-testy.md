@@ -20,6 +20,7 @@
 2. Problemy z ładowaniem obrazów z lokalnego komputera oraz nieprawidłowe wyświetlanie.
 3. Problemy z rozdzielczością obrazów, które się rozjeżdżają i nie wyświetlają poprawnie.
 4. W końcu zdecydowano się na rezygnację z obrazów z powodu problemów z wyświetlaniem.
+5. Po stworzeniu ikony i uruchomieniu programu przez ikonę nie działa wyszukiwanie przepisu.
 
 **Podsumowanie testów:**
 W projekcie udało się poprawnie skonfigurować połączenie z bazą danych, dodać funkcje wyszukiwania i obsługi interfejsu użytkownika, a także implementować mechanizmy obsługi błędów. Natomiast problemy z przyciskami "Kuchnia Świata" oraz wyświetlaniem obrazów nie zostały rozwiązane, co doprowadziło do rezygnacji z implementacji tych funkcji.
