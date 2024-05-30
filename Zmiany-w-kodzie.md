@@ -83,3 +83,11 @@ Modyfikacja zapytania MySQL aby wyszukiwarka szukała po każdym słowie zawarty
 * Dodałem etykietę self.results_label w metodzie create_welcome_screen.
 * Zaktualizowałem create_recipe_screen, aby wyświetlała liczbę znalezionych przepisów.
 * Zaktualizowałem metodę display_no_results_message, aby aktualizowała self.results_label na "Znaleziono 0 przepisów".
+
+**Zmiany 30.05.2024**
+*Dodanie ikony na Pulpit i uruchomienie programu.
+*Na początku skryptu project_przepisy.py dodaliśmy shebang #!/usr/bin/env python3, aby umożliwić jego bezpośrednie uruchamianie jako skrypt.
+*Zmieniliśmy uprawnienia pliku project_przepisy.py, aby był wykonywalny (chmod +x).
+*Zaktualizowaliśmy funkcję load_tags, aby używała pełnej ścieżki do pliku config.json.
+*Dodaliśmy obsługę błędów, aby uniknąć odwołań do zmiennej mydb przed jej przypisaniem, co zapobiega wystąpieniu UnboundLocalError.
+*Zaktualizowaliśmy plik .desktop, aby używał interpretera Pythona (python3) do uruchamiania skryptu i dodaliśmy przekierowanie wyjścia do pliku logów.
