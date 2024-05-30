@@ -13,6 +13,7 @@
 12. Dodanie pogrubienia dla nagłówków oraz zawijania tekstu dla etykiet składników i sposobu przygotowania.
 13. Wyskakiwaly błędy po zakończeniu działania programu. Dodano metody display_no_meal_selected_message do wyświetlania komunikatu ostrzegawczego, gdy użytkownik nie wybierze typu dania.
 14. Dodanie etykiety self.results_label do wyświetlania liczby znalezionych przepisów.
+15. Utworzono ikonę, która nie reagowała na kliknięcie. Podczas uruchamiania przez terminal wyskakiwały błędy związane z bazą i plikiem .json. Dodano shebang #!/usr/bin/env python3, aby umożliwić jego bezpośrednie uruchamianie jako skrypt. Ikona zaczęła działać.
 
 **To czego nie udało się zrobić:**
 1. Przyciski "Kuchnia Świata". Brak reakcji na przyciski "Kuchnia Świata". Problem nie został naprawiony.
